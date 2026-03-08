@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Disciplinas</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div class="barra_lateral">
+        <div class="header_lateral">
+            <h3>Disciplinas</h3>
+            <button onclick="novaDisciplina()" class="btn_add">+</button>
+        </div>
+        <div id="lista_disciplinas"></div>
+    </div>
+
+    <div class="painel_principal" id="tela_vazia">
+        <p>Selecione ou crie uma disciplina na barra lateral.</p>
+    </div>
+
+    <div class="painel_principal" id="tela_conteudo" style="display: none;">
+        <div class="header_disciplina">
+            <div>
+                <h2 id="titulo_disciplina">Nome da Disciplina</h2>
+                <span id="media_disciplina" class="badge_media">Média: 0.00</span>
+            </div>
+            <div class="acoes_disciplina">
+                <button onclick="abrirModalAtividade()" class="btn_nova_atividade">+ Criar Atividade</button>
+                <button onclick="deletarDisciplinaAtual()" class="btn_excluir_disciplina">Excluir Disciplina</button>
+            </div>
+        </div>
+
+        <div id="lista_atividades" class="grade_atividades">
+        </div>
+    </div>
+
+    <div id="modal_atividade" class="fundo_modal" style="display: none;">
+        <div class="caixa_modal">
+            <h3>Nova Atividade</h3>
+            <form id="form_atividade" onsubmit="salvarAtividade(event)">
+                <label>Nome da Atividade:</label>
+                <input type="text" id="input_nome" required>
+
+                <label>Categoria:</label>
+                <select id="select_categoria" required>
+                    <option value="estudo">Estudo</option>
+                    <option value="trabalho">Trabalho</option>
+                    <option value="prova">Prova</option>
+                </select>
+
+                <label>Prioridade:</label>
+                <select id="select_prioridade" required>
+                    <option value="baixa">Baixa</option>
+                    <option value="media">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+
+                <label>Nota:</label>
+                <input type="number" id="input_nota" required>
+
+                <label>Data:</label>
+                <input type="date" id="input_data" required>
+
+                <div class="acoes_form">
+                    <button type="button" class="btn_cancelar" onclick="fecharModal()">Cancelar</button>
+                    <button type="submit" class="btn_salvar">Salvar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./js/app.js"></script>
+</body>
+
+</html>

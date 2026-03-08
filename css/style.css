@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    background-color: #f4f7f6;
+}
+
+.barra_lateral {
+    width: 300px;
+    background: #fff;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+}
+
+.header_lateral {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_lateral h3 {
+    margin: 0;
+    color: #333;
+}
+
+#lista_disciplinas {
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.item_disciplina {
+    padding: 15px;
+    margin-bottom: 8px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+    color: #555;
+}
+
+.item_disciplina:hover {
+    background: #e2e6ea;
+}
+
+.disciplina_ativa {
+    background: #2a7897;
+    color: white;
+}
+
+.painel_principal {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+#tela_vazia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-size: 18px;
+}
+
+.header_disciplina {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.header_disciplina h2 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.badge_media {
+    background: #9b88f3;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.acoes_disciplina {
+    display: flex;
+    gap: 10px;
+}
+
+.card_atividade {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #ccc;
+}
+
+
+.info_atividade h4 { margin: 0 0 5px 0; }
+
+.detalhes_atividade {
+    font-size: 13px;
+    color: #666;
+    display: flex;
+    gap: 15px;
+}
+
+.nota_atividade {
+    font-weight: bold;
+    color: #333;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 15px;
+    font-weight: bold;
+}
+
+.btn_add {
+    background: #2a7897;
+    color: white;
+    border-radius: 15%;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn_nova_atividade, 
+.btn_salvar {
+    background: #2e336e;
+    color: white;
+    padding: 10px 20px;
+}
+
+.btn_excluir_disciplina, 
+.btn_excluir_atividade {
+    background: #e63e4f;
+    color: white;
+}
+
+.btn_cancelar {
+    background: #6c757d;
+    color: white;
+}
+
+.fundo_modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.caixa_modal {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 400px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.caixa_modal label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.caixa_modal input,
+.caixa_modal select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.acoes_form {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
